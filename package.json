@@ -1,5 +1,5 @@
 {
-  "name": "@bgd-labs/foundry-gas-diff",
+  "name": "@aave-dao/foundry-gas-diff",
   "version": "1.0.0",
   "description": "Creates a gas diff between two gas outputs",
   "files": [
@@ -12,7 +12,7 @@
     "build": "tsup",
     "test": "vitest"
   },
-  "author": "BGD labs",
+  "author": "Aave",
   "license": "MIT",
   "devDependencies": {
     "@actions/core": "^1.11.1",
