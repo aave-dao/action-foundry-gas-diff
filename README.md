@@ -10,5 +10,5 @@ We might consider changing this in a future version.
 ## Usage
 
 ```yaml
-- uses: bgd-labs/action-foundry-gas-diff@main
+- uses: aave-dao/action-foundry-gas-diff@main
 ```
